@@ -52,3 +52,8 @@ Or run a single app — see each app's README:
 - [Project Manual](docs/project-manual.md) — the rescue-net.eu MVP planning
   manual covering vision, scope, roles, data model, API design, security,
   GDPR, deployment, and roadmap.
+- [Delivery Roadmap](docs/roadmap.md) — the execution plan across all surfaces
+  (website, backend, web console, native iOS + Android apps, infra, security,
+  compliance) through the manual's Phase 4.
+- [ADR 0001](docs/adr/0001-native-mobile-apps.md) — decision to build native
+  iOS + Android apps (replacing the Flutter prototype).
